@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate, noai, noimageai">
+<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="GPTBot" content="noindex, nofollow">
+<meta name="ChatGPT-User" content="noindex, nofollow">
+<meta name="Google-Extended" content="noindex, nofollow">
+<meta name="CCBot" content="noindex, nofollow">
+<meta name="anthropic-ai" content="noindex, nofollow">
+<meta name="ClaudeBot" content="noindex, nofollow">
+<meta name="PerplexityBot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Aarav &amp; Ananya | Royal Wedding Invitation | Dawat Naama</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Pinyon+Script&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css">
+<link rel="stylesheet" href="https://cdn-uicons.flaticon.com/2.6.0/uicons-brands/css/uicons-brands.css">
+<style>
+:root{
+  --gold:#c9a24f; --gold-dark:#8a6a2f; --gold-light:#ecd59e; --gold-pale:#f7ebc9;
+  --ivory:#fbf7f0; --cream:#f4ece0; --ink:#4a3b28;
+  --sage:#59695f; --sage-deep:#46544b; --blush:#f7e1d7;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth;background:#3f4b44}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;color:var(--ink);font-family:'Cormorant Garamond',serif;font-weight:500;overflow-x:hidden;
+  background:#3f4b44}
+.fi{display:inline-flex;align-items:center;justify-content:center;line-height:1}
+.fi:before{line-height:1}
+body.locked{overflow:hidden;height:100vh}
+img{display:block;max-width:100%;-webkit-user-drag:none;user-drag:none;pointer-events:none}
+button{font:inherit;border:0;background:none;color:inherit;cursor:pointer}
+
+/* ================= OPENING (no text) ================= */
+#opening{position:fixed;inset:0;z-index:100;background:#f6efe4;display:flex;align-items:center;justify-content:center;cursor:pointer;will-change:opacity,-webkit-mask-image,mask-image}
+#opening .stage{position:relative;width:100%;height:100%;max-width:480px;overflow:hidden;transform-origin:50% 50%;will-change:transform}
+#opening img,#opening video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#opening video{opacity:0;transition:opacity .4s ease}
+#opening.playing video{opacity:1}
+#opening .tap{position:absolute;left:50%;bottom:calc(10% + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:12px;white-space:nowrap;
+  padding:11px 24px;border-radius:40px;background:rgba(255,250,238,.88);border:1px solid #c9a24f;
+  font-family:'Cinzel',serif;font-weight:600;font-size:11px;letter-spacing:.38em;color:#7a5a1c;
+  box-shadow:0 6px 18px rgba(74,59,40,.18);animation:tapBreath 2.4s ease-in-out infinite;transition:opacity .6s ease,transform .6s ease}
+#opening .tap::before,#opening .tap::after{content:"";width:18px;height:1px;background:#c9a24f}
+#opening .tap::after{margin-left:-.38em}
+@keyframes tapBreath{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-5px)}}
+#opening.playing .tap{opacity:0;animation:none;transform:translateX(-50%) translateY(12px);pointer-events:none}
+#opening.done{display:none}
+
+/* ================= MAIN / SECTIONS ================= */
+main{max-width:480px;margin:0 auto;position:relative;overflow:hidden;box-shadow:0 0 60px rgba(0,0,0,.5);
+  opacity:0;transform:scale(.62);transform-origin:50% 50vh;transition:opacity 1.4s ease,transform 2.6s cubic-bezier(.16,1,.3,1)}
+main.shown{opacity:1;transform:none}
+section{position:relative;min-height:100vh;min-height:100svh;scroll-snap-align:start;scroll-snap-stop:always;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px 24px;overflow:hidden;isolation:isolate}
+body:not(.unlocked) section.gated{display:none}
+
+.light{--bg:#fbf4ef;--fr:#b8893a;background:#fbf4ef;color:var(--sage)}
+.sage{--bg:var(--sage);--fr:#e2c47e;background:var(--sage);color:var(--blush)}
+section:not(#card){padding:62px 34px}
+section:not(#card) > *:not(.rf){position:relative;z-index:1}
+
+/* ---------- text magic ---------- */
+.caps{font-family:'Cinzel',serif;font-weight:600;letter-spacing:.34em;text-transform:uppercase;font-size:11px;margin-bottom:8px}
+.light .caps{color:var(--sage)} .sage .caps{color:var(--gold-light)}
+.title{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(42px,11.5vw,56px);line-height:1.3;padding:.08em .2em .14em;overflow:visible}
+[data-split] .w{display:inline-block;white-space:nowrap}
+[data-split] .ch{display:inline-block;opacity:0;transform:translateY(.55em) rotateX(-90deg) scale(.7);filter:blur(10px);transform-origin:50% 100%;
+  transition:opacity .9s ease,transform 1.1s cubic-bezier(.2,1.3,.3,1),filter 1s ease;transition-delay:calc(var(--i)*45ms + var(--d,0ms))}
+.active [data-split] .ch{opacity:1;transform:none;filter:none}
+.gold-text .ch{padding:.22em .34em .4em;margin:-.22em -.34em -.4em;color:transparent;-webkit-background-clip:text;background-clip:text;
+  background-image:linear-gradient(100deg,#7d5a22 0%,#a9802f 22%,#dcb765 38%,#a9802f 52%,#7d5a22 75%,#a9802f 100%);background-size:300% 100%;
+  animation:goldwave 4.5s linear infinite;animation-delay:calc(var(--i)*-.12s)}
+.sage .gold-text .ch{background-image:linear-gradient(100deg,#b8893a 0%,#f0d58c 22%,#fffbe8 38%,#f0d58c 52%,#b8893a 75%,#f0d58c 100%)}
+@keyframes goldwave{to{background-position:-300% 0}}
+
+.fx{opacity:0;transform:translateY(26px);filter:blur(8px);transition:opacity 1.1s ease,transform 1.2s cubic-bezier(.2,.9,.2,1),filter 1.1s ease;transition-delay:var(--d,0ms)}
+.fx.zoom{transform:scale(.82)}
+.fx.left{transform:translateX(-40px)} .fx.right{transform:translateX(40px)}
+.active .fx{opacity:1;transform:none;filter:none}
+
+.orn{width:220px;height:24px;margin:10px auto 6px;display:block;color:var(--gold)}
+.orn path,.orn line{fill:none;stroke:currentColor;stroke-width:1.2;stroke-dasharray:240;stroke-dashoffset:240;transition:stroke-dashoffset 2s cubic-bezier(.6,0,.2,1) .5s}
+.orn .gem{fill:currentColor;stroke:none;transform-origin:110px 12px;transform:scale(0) rotate(-180deg);transition:transform 1s cubic-bezier(.3,1.6,.5,1) 1.4s}
+.active .orn path,.active .orn line{stroke-dashoffset:0}
+.active .orn .gem{transform:none}
+
+.lead{font-size:18px;line-height:1.6}
+.light .lead{color:var(--sage)} .sage .lead{color:var(--blush)}
+
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 26px;border-radius:40px;overflow:hidden;
+  font-family:'Cinzel',serif;font-size:11px;letter-spacing:.22em;text-decoration:none;text-transform:uppercase;transition:transform .25s ease,box-shadow .3s ease;will-change:transform}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:sheen 3.8s ease-in-out infinite}
+@keyframes sheen{0%,60%{left:-60%}100%{left:140%}}
+.btn-gold{background:linear-gradient(135deg,#f3dc9b,#c9a24f 45%,#9c7535);color:#3f4b44;box-shadow:0 8px 24px rgba(201,162,79,.35),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn-line{border:1px solid var(--gold);color:var(--gold-dark);background:rgba(255,255,255,.55)}
+.sage .btn-line{color:var(--blush);background:rgba(255,255,255,.06)}
+.btn-sm{padding:8px 18px;font-size:9.5px}
+
+/* ================= HERO CARD ================= */
+#card{padding:0;background:#f4ece0}
+.card-wrap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max(100%,calc(100svh*9/16));aspect-ratio:900/1600}
+.card-wrap > *{will-change:transform;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.card-wrap .card-bg{position:absolute;left:14%;top:6%;width:72%;height:85%;object-fit:cover;z-index:0;filter:sepia(.35) saturate(.8) brightness(1.08)}
+.card-wrap .card-tint{position:absolute;left:14%;top:6%;width:72%;height:85%;z-index:1;background:radial-gradient(ellipse at 50% 45%,rgba(253,250,244,.84) 0%,rgba(251,246,236,.72) 60%,rgba(247,238,222,.55) 100%)}
+.card-wrap .frame{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+.card-text{position:absolute;left:26%;right:26%;top:17%;bottom:20%;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;text-shadow:0 0 12px rgba(255,255,255,.95),0 0 3px rgba(255,255,255,.9)}
+.card-text .ganesh{font-size:26px;color:#9a6f22;animation:glowOm 3s ease-in-out infinite}
+@keyframes glowOm{50%{text-shadow:0 0 18px #f3d48a,0 0 4px #fff}}
+.card-text .shlok{font-size:13px;font-weight:600;font-style:italic;color:#8a6424;line-height:1.4;margin:6px 0 10px}
+.card-text .small{font-size:13.5px;font-weight:600;line-height:1.35;color:#8a6424}
+.card-text .name{font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(34px,10vw,46px);line-height:1.35;margin:2px 0 0;padding:.06em .25em .12em;overflow:visible}
+.card-text .amp{font-family:'Pinyon Script',cursive;font-size:30px;line-height:1.3;padding:0 .2em;color:var(--gold);display:inline-block;animation:ampSpin 6s ease-in-out infinite}
+@keyframes ampSpin{0%,80%{transform:rotateY(0)}90%{transform:rotateY(180deg) scale(1.2)}100%{transform:rotateY(360deg)}}
+.card-text .parents{font-family:'Cinzel',serif;font-size:8.5px;font-weight:600;letter-spacing:.06em;color:#8a6424;line-height:1.5}
+.card-text .name{filter:drop-shadow(0 0 5px rgba(255,255,255,.95)) drop-shadow(0 1px 1px rgba(110,76,23,.25))}
+.card-text .gold-text .ch{text-shadow:none;background-image:linear-gradient(100deg,#6b4812 0%,#9a6f22 22%,#d2a64e 38%,#9a6f22 52%,#6b4812 75%,#9a6f22 100%)}
+.card-text .btn-line{color:#7a5a1c;border-color:#b8893a;font-weight:600;background:rgba(255,250,238,.75)}
+.card-text .btn{margin-top:12px}
+.twinkle{position:absolute;z-index:4;width:14px;height:14px;pointer-events:none;animation:twinkle 2.6s ease-in-out infinite}
+.twinkle::before,.twinkle::after{content:"";position:absolute;left:50%;top:50%;background:#fff;border-radius:2px;box-shadow:0 0 8px #ffe7a6,0 0 14px #e8c26a}
+.twinkle::before{width:2px;height:14px;margin:-7px 0 0 -1px}.twinkle::after{width:14px;height:2px;margin:-1px 0 0 -7px}
+@keyframes twinkle{0%,100%{transform:scale(0) rotate(0);opacity:0}50%{transform:scale(1) rotate(90deg);opacity:1}}
+
+/* ================= HEART SCRATCH ================= */
+.heart-stage{position:relative;width:280px;height:262px;margin:22px auto 14px;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45)) drop-shadow(0 0 22px rgba(233,196,106,.25))}
+.heart-stage.won{animation:heartWin 1.2s cubic-bezier(.3,1.6,.5,1)}
+@keyframes heartWin{40%{transform:scale(1.12)}}
+.heart-inner{position:absolute;inset:0;clip-path:url(#heartClip);-webkit-clip-path:url(#heartClip)}
+.scratch-under{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6% 0 16%;
+  background:radial-gradient(circle at 50% 38%,#fdf3ee 0%,var(--blush) 70%,#efcfc1 100%)}
+.scratch-under .day{font-family:'Cinzel',serif;font-size:11px;letter-spacing:.42em;padding-left:.42em;color:var(--sage)}
+.scratch-under .rule{width:46px;height:1px;background:var(--gold);margin:8px 0 6px}
+.scratch-under .num{font-family:'Cinzel',serif;font-size:60px;line-height:.95;color:var(--sage)}
+.scratch-under .month{font-family:'Great Vibes',cursive;font-size:30px;color:var(--gold-dark);line-height:1.15}
+.scratch-under .year{font-family:'Cinzel',serif;font-size:12px;letter-spacing:.5em;padding-left:.5em;color:var(--sage);margin-top:2px}
+#scratch{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity 1s ease,transform 1s ease}
+#scratch.cleared{opacity:0;transform:scale(1.15);pointer-events:none}
+.heart-sheen{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);background-size:250% 100%;animation:hs 3.2s ease-in-out infinite;mix-blend-mode:soft-light;transition:opacity .6s}
+@keyframes hs{0%{background-position:150% 0}100%{background-position:-100% 0}}
+.won .heart-sheen{opacity:0}
+.heart-line{position:absolute;inset:-6px;width:calc(100% + 12px);height:calc(100% + 12px);pointer-events:none;overflow:visible}
+.heart-line .base{fill:none;stroke:rgba(236,213,158,.55);stroke-width:.8}
+.heart-line .run{fill:none;stroke:#fff3cf;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:28 272;animation:run 3s linear infinite;filter:drop-shadow(0 0 3px #ffd77a)}
+@keyframes run{to{stroke-dashoffset:-300}}
+.lock-note{display:inline-flex;align-items:center;gap:8px;font-size:17px;font-style:italic;color:var(--blush)}
+.lock-note .fi{color:var(--gold-light);font-size:15px}
+.lock-note .lk{display:inline-block;animation:wiggle 2.4s ease-in-out infinite}
+@keyframes wiggle{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-14deg)}90%{transform:rotate(12deg)}95%{transform:rotate(-6deg)}}
+.unlocked .lock-note .lk{animation:none}
+.next-cue{margin-top:16px;opacity:0;transform:translateY(10px);transition:all .8s ease;color:var(--gold-light);font-family:'Cinzel',serif;font-size:10px;letter-spacing:.3em}
+.next-cue span{display:flex;justify-content:center;margin-top:6px;font-size:16px;animation:bob 1.4s ease-in-out infinite}
+.unlocked .next-cue{opacity:1;transform:none}
+@keyframes bob{50%{transform:translateY(6px)}}
+
+/* ================= COUNTDOWN ================= */
+.orbit{position:relative;width:230px;height:230px;margin:20px auto 18px}
+.orbit svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.orbit .track{fill:none;stroke:rgba(201,162,79,.22);stroke-width:2}
+.orbit .prog{fill:none;stroke:url(#goldGrad);stroke-width:3;stroke-linecap:round;transform:rotate(-90deg);transform-origin:50% 50%;transition:stroke-dashoffset .9s cubic-bezier(.3,1.3,.5,1)}
+.orbit .dash{fill:none;stroke:var(--gold);stroke-width:1;stroke-dasharray:2 8;transform-origin:50% 50%;animation:spin 40s linear infinite reverse}
+.orbit .dash2{fill:none;stroke:var(--gold-light);stroke-width:.6;stroke-dasharray:30 12 4 12;transform-origin:50% 50%;animation:spin 26s linear infinite}
+.orbit .core{position:absolute;inset:34px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 35% 30%,#fff,#f8eed8);box-shadow:inset 0 0 0 1px var(--gold-light),0 10px 30px rgba(138,106,47,.2)}
+.orbit .mono{font-family:'Great Vibes',cursive;font-size:44px;color:var(--gold-dark);line-height:1}
+.orbit .sub{font-family:'Cinzel',serif;font-size:10px;letter-spacing:.28em;color:var(--sage);margin-top:4px}
+.orbit .dot{position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px;border-radius:50%;background:radial-gradient(circle,#fff,#e9c46a);box-shadow:0 0 12px #e9c46a,0 0 24px #e9c46a}
+.odo{display:flex;justify-content:center;gap:10px}
+.odo .unit{position:relative;width:72px;padding:12px 0 9px;border-radius:14px;overflow:hidden;
+  background:linear-gradient(160deg,rgba(255,255,255,.95),rgba(250,241,222,.9));border:1px solid var(--gold-light);box-shadow:0 10px 24px rgba(138,106,47,.18)}
+.odo .unit::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.9) 50%,transparent 60%);background-size:300% 100%;animation:hs 5s ease-in-out infinite}
+.odo .digits{display:flex;justify-content:center;height:1.1em;overflow:hidden;font-family:'Cinzel',serif;font-size:30px;color:var(--sage);line-height:1.1em}
+.odo .col{display:flex;flex-direction:column;transition:transform .8s cubic-bezier(.4,1.6,.5,1)}
+.odo .col span{height:1.1em}
+.odo small{display:block;font-family:'Cinzel',serif;font-size:9px;letter-spacing:.2em;color:var(--sage);margin-top:4px}
+
+/* ================= CELEBRATIONS (3D royal deck) ================= */
+.ring-stage{position:relative;width:100%;height:300px;margin:14px 0 6px;perspective:900px;perspective-origin:50% 40%;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.ring-stage:active{cursor:grabbing}
+.ring{position:absolute;inset:0;transform-style:preserve-3d}
+.ev-card{position:absolute;left:50%;top:50%;width:154px;height:236px;margin:-118px 0 0 -77px;transform-style:preserve-3d}
+.ev-inner{position:absolute;inset:0;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.3,1.35,.4,1)}
+.ev-card.flipped .ev-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:77px 77px 16px 16px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;opacity:var(--o,1);transition:box-shadow .5s}
+.front{background:var(--sage-deep);border:1px solid var(--gold);
+  box-shadow:inset 0 0 0 5px var(--sage-deep),inset 0 0 0 6px rgba(201,162,79,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 12px}
+.front::before{content:"";position:absolute;inset:12px 12px auto;height:110px;border:1px solid rgba(201,162,79,.45);border-bottom:0;border-radius:70px 70px 0 0}
+.front::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,230,160,.35) 48%,transparent 62%);background-size:300% 100%;animation:hs 4s ease-in-out infinite}
+.front .ico{position:relative;width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;margin-top:6px;
+  background:radial-gradient(circle,#fff6dc,#e2c27a);color:var(--sage);box-shadow:0 0 0 3px var(--sage-deep),0 0 0 4px var(--gold),0 0 24px rgba(233,196,106,.55)}
+.front .nm{font-family:'Great Vibes',cursive;font-size:32px;line-height:1;color:var(--gold-light);margin-top:16px}
+.front .dy{font-family:'Cinzel',serif;font-size:9px;letter-spacing:.22em;color:var(--blush);margin-top:8px}
+.front .tp{position:absolute;bottom:12px;left:0;right:0;font-family:'Cinzel',serif;font-size:7.5px;letter-spacing:.3em;color:rgba(247,225,215,.6)}
+.back{transform:rotateY(180deg);background:#fdf7f3;border:1px solid var(--gold);
+  box-shadow:inset 0 0 0 5px #fbf5e6,inset 0 0 0 6px var(--gold-light);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 14px;color:var(--sage)}
+.back .tm{display:flex;align-items:center;gap:6px;font-family:'Cinzel',serif;font-size:18px;color:var(--sage)}
+.back .tm .fi,.back .pl .fi{color:var(--gold-dark);font-size:13px}
+.back .nm2{font-family:'Great Vibes',cursive;font-size:26px;color:var(--gold-dark);line-height:1.1;margin:4px 0}
+.back .pl{font-size:14px;line-height:1.35;color:var(--sage)}
+.back .pl .fi{display:flex;margin:0 auto 3px}
+.back .dc{display:flex;align-items:center;gap:5px;margin-top:10px;font-family:'Cinzel',serif;font-size:8.5px;letter-spacing:.18em;color:var(--gold-dark)}
+.back .sw{display:flex;align-items:center;gap:6px;justify-content:center;margin-top:5px;font-size:14px;font-style:italic;color:var(--sage)}
+.back .sw i{width:14px;height:14px;border-radius:50%;border:1px solid var(--gold);box-shadow:0 0 0 2px #fff inset}
+.ev-card.front-most .front{box-shadow:inset 0 0 0 5px var(--sage-deep),inset 0 0 0 6px rgba(201,162,79,.7),0 0 34px rgba(233,196,106,.5)}
+.ring-ctrl{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:4px}
+.ring-ctrl .arw{width:36px;height:36px;border-radius:50%;border:1px solid var(--gold);color:var(--gold-light);font-size:14px;display:flex;align-items:center;justify-content:center;transition:transform .2s,background .3s}
+.ring-ctrl .arw:active{transform:scale(.9);background:rgba(201,162,79,.25)}
+.chips{display:flex;gap:6px}
+.chip{position:relative;white-space:nowrap;padding:7px 10px;border-radius:30px;border:1px solid rgba(201,162,79,.45);font-family:'Cinzel',serif;font-size:9px;letter-spacing:.15em;color:var(--blush);transition:all .5s cubic-bezier(.3,1.4,.5,1)}
+.chip.on{background:linear-gradient(135deg,#f3dc9b,#c9a24f 50%,#9c7535);color:var(--sage-deep);border-color:transparent;transform:translateY(-3px);box-shadow:0 6px 16px rgba(201,162,79,.4)}
+.ring-hint{margin-top:12px;font-size:15px;font-style:italic;color:var(--blush);opacity:.85}
+.ring-hint b{font-weight:500;color:var(--gold-light)}
+
+/* ================= VENUE ================= */
+.palace{width:220px;height:92px;color:var(--gold-dark);margin:2px auto 4px;display:block}
+.palace path{fill:none;stroke:currentColor;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 4s cubic-bezier(.5,0,.2,1) .4s}
+.active .palace path{stroke-dashoffset:0}
+.venue-card{position:relative;width:100%;max-width:380px;padding:18px 16px 18px;border-radius:22px;background:rgba(255,255,255,.75);backdrop-filter:blur(6px);border:1px solid var(--gold-light);box-shadow:0 14px 34px rgba(138,106,47,.18)}
+.venue-card h3{font-family:'Cinzel',serif;font-size:16px;letter-spacing:.1em;color:var(--sage);font-weight:400}
+.venue-card address{font-style:normal;font-size:17px;line-height:1.45;color:var(--sage);margin:6px 0 12px}
+.map-panel{height:220px;border-radius:14px;overflow:hidden;border:1px solid var(--gold-light)}
+.map{width:100%;height:100%;border:0;display:block}
+.venue-card .btn{margin-top:14px}
+
+/* ================= THANKS + FOOTER ================= */
+#thanks{padding-bottom:0!important;justify-content:space-between}
+.thanks-body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-top:10px}
+.big-heart{width:96px;height:90px;cursor:pointer;margin-bottom:8px;animation:beat 1.6s ease-in-out infinite;transform-origin:50% 60%}
+.big-heart path{fill:url(#goldGrad);fill-opacity:0;stroke:var(--gold-light);stroke-width:1.4;stroke-dasharray:320;stroke-dashoffset:320;transition:stroke-dashoffset 2.5s ease .3s,fill-opacity 1.2s ease 2.3s}
+.active .big-heart path{stroke-dashoffset:0;fill-opacity:1}
+@keyframes beat{0%,100%{transform:scale(1)}14%{transform:scale(1.12)}28%{transform:scale(1)}42%{transform:scale(1.08)}}
+.sign{font-family:'Great Vibes',cursive;font-size:46px;margin-top:16px;line-height:1.3;padding:.08em .2em .14em}
+.fam{font-family:'Cinzel',serif;font-size:10.5px;letter-spacing:.24em;color:var(--blush);margin-top:8px}
+.tap-heart{font-size:15px;font-style:italic;color:var(--blush);margin-top:4px}
+.float-heart{position:fixed;z-index:85;pointer-events:none;font-size:22px;color:#c9a24f;animation:floatUp 2.6s ease-out forwards}
+@keyframes floatUp{0%{transform:translate(0,0) scale(.4);opacity:1}100%{transform:translate(var(--x),-260px) scale(1.3) rotate(var(--r));opacity:0}}
+footer.dn{width:calc(100% + 68px);margin:0 -34px 0;background:#eff0ee;padding:18px 16px 20px;text-align:center;border-top:1px solid #e2dccf}
+footer.dn img{width:100%;max-width:420px;margin:0 auto}
+
+
+/* ================= ROYAL GOLD FRAME (all sections after hero) ================= */
+.rf{position:absolute;inset:0;pointer-events:none;z-index:0;color:var(--fr)}
+.rf .e{position:absolute;display:block;border-color:currentColor;opacity:.9;transition:transform 1.6s cubic-bezier(.6,0,.2,1) .2s}
+.rf .e.t,.rf .e.b{left:108px;right:108px;height:5px;border-top:1px solid;border-bottom:1px solid;transform:scaleX(0)}
+.rf .e.t{top:14px}.rf .e.b{bottom:14px}
+.rf .e.l,.rf .e.r{top:108px;bottom:108px;width:5px;border-left:1px solid;border-right:1px solid;transform:scaleY(0)}
+.rf .e.l{left:14px}.rf .e.r{right:14px}
+.active .rf .e{transform:none}
+.rf .c{position:absolute;width:110px;height:110px;overflow:visible;stroke:currentColor;stroke-width:1;fill-opacity:0;
+  stroke-dasharray:260;stroke-dashoffset:260;transition:stroke-dashoffset 2.4s cubic-bezier(.5,0,.2,1) .3s,fill-opacity 1.2s ease 1.6s}
+.active .rf .c{stroke-dashoffset:0;fill-opacity:1;animation:cornerGlow 4.5s ease-in-out 2.4s infinite}
+.rf .c.tl{left:0;top:0}.rf .c.tr{right:0;top:0;transform:scaleX(-1)}.rf .c.bl{left:0;bottom:0;transform:scaleY(-1)}.rf .c.br{right:0;bottom:0;transform:scale(-1,-1)}
+@keyframes cornerGlow{0%,100%{filter:drop-shadow(0 0 0 rgba(240,205,120,0))}50%{filter:drop-shadow(0 0 5px rgba(240,205,120,.75))}}
+.rf .crest{position:absolute;left:50%;width:132px;height:34px;margin-left:-66px;background:var(--bg);display:flex;justify-content:center;
+  opacity:0;transform:scale(.4);transition:opacity 1s ease 1.2s,transform 1.2s cubic-bezier(.3,1.6,.5,1) 1.2s}
+.rf .crest.top{top:0}.rf .crest.bot{bottom:0}
+.rf .crest svg{width:120px;height:34px;stroke:currentColor;stroke-width:1;overflow:visible}
+.rf .crest.bot svg{transform:rotate(180deg)}
+.active .rf .crest{opacity:1;transform:none}
+.rf .side{position:absolute;top:50%;width:14px;height:40px;margin-top:-20px;background:var(--bg);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity 1s ease 1.8s}
+.rf .side.l{left:10px}.rf .side.r{right:10px}
+.rf .side i{width:7px;height:7px;transform:rotate(45deg);background:currentColor;box-shadow:0 0 0 2px var(--bg),0 0 0 3px currentColor}
+.active .rf .side{opacity:1}
+.rf .glint{position:absolute;width:10px;height:10px;opacity:0}
+.active .rf .glint{animation:twinkle 3.2s ease-in-out infinite}
+.rf .glint::before,.rf .glint::after{content:"";position:absolute;left:50%;top:50%;background:#fff8dc;border-radius:2px;box-shadow:0 0 6px #ffe7a6,0 0 12px #e8c26a}
+.rf .glint::before{width:2px;height:10px;margin:-5px 0 0 -1px}.rf .glint::after{width:10px;height:2px;margin:-1px 0 0 -5px}
+#thanks{padding-top:0!important}
+.thanks-body > *:not(.rf){position:relative;z-index:1}
+#thanks .thanks-body{align-self:stretch;margin:0 -34px;padding:58px 34px 30px}
+
+/* ================= GLOBAL FX ================= */
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:80;pointer-events:none}
+.petal{position:fixed;top:-20px;z-index:79;pointer-events:none;width:12px;height:14px;background:radial-gradient(circle at 30% 30%,#fff,#f6d9d0);border-radius:60% 0 60% 0;opacity:.95;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--x),110vh) rotate(720deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body class="locked">
+
+<!-- shared SVG defs -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="heartClip" clipPathUnits="objectBoundingBox">
+      <path d="M0.5,0.97 C0.5,0.97 0.03,0.66 0.03,0.33 C0.03,0.15 0.17,0.03 0.32,0.03 C0.41,0.03 0.47,0.08 0.5,0.15 C0.53,0.08 0.59,0.03 0.68,0.03 C0.83,0.03 0.97,0.15 0.97,0.33 C0.97,0.66 0.5,0.97 0.5,0.97 Z"/>
+    </clipPath>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e3ad"/><stop offset=".5" stop-color="#c9a24f"/><stop offset="1" stop-color="#8a6a2f"/>
+    </linearGradient>
+
+    <symbol id="rfCorner" viewBox="0 0 110 110">
+      <path fill="none" d="M110 14.5 H36 A21.5 21.5 0 0 1 14.5 36 V110"/>
+      <path fill="none" d="M110 20.5 H44 A23.5 23.5 0 0 1 20.5 44 V110"/>
+      <path fill="none" d="M36 36 C48 31 55 40 67 33 C75 28 82 30 90 35"/>
+      <path fill="none" d="M36 36 C31 48 40 55 33 67 C28 75 30 82 35 90"/>
+      <path fill="none" d="M67 33 C68 26 77 25 78 31 C79 35 74 37 72 34"/>
+      <path fill="none" d="M33 67 C26 68 25 77 31 78 C35 79 37 74 34 72"/>
+      <g fill="url(#goldGrad)" stroke="none">
+        <path d="M13 2 Q18 8 13 13 Q8 8 13 2Z"/><path d="M24 13 Q18 18 13 13 Q18 8 24 13Z"/>
+        <path d="M13 24 Q8 18 13 13 Q18 18 13 24Z"/><path d="M2 13 Q8 8 13 13 Q8 18 2 13Z"/>
+        <circle cx="13" cy="13" r="2.4"/><circle cx="36" cy="36" r="3"/>
+        <path d="M0 0 Q6 -5 12 0 Q6 5 0 0Z" transform="translate(46 34) rotate(-28)"/>
+        <path d="M0 0 Q6 -5 12 0 Q6 5 0 0Z" transform="translate(82 31) rotate(18)"/>
+        <path d="M0 0 Q6 -5 12 0 Q6 5 0 0Z" transform="translate(34 46) rotate(118)"/>
+        <path d="M0 0 Q6 -5 12 0 Q6 5 0 0Z" transform="translate(31 82) rotate(72)"/>
+        <circle cx="98" cy="27" r="1.4"/><circle cx="27" cy="98" r="1.4"/>
+        <circle cx="56" cy="27" r="1.1"/><circle cx="27" cy="56" r="1.1"/>
+      </g>
+    </symbol>
+    <symbol id="rfCrest" viewBox="0 0 120 34">
+      <path fill="url(#goldGrad)" d="M60 3 C66 10 66 20 60 28 C54 20 54 10 60 3Z"/>
+      <path fill="none" d="M60 28 C52 24 45 18 43 10 C51 12 57 18 60 28Z"/>
+      <path fill="none" d="M60 28 C68 24 75 18 77 10 C69 12 63 18 60 28Z"/>
+      <path fill="none" d="M46 30 H74"/>
+      <path fill="none" d="M40 18 C31 11 21 25 11 18 C7 15 5 19 9 21"/>
+      <path fill="none" d="M80 18 C89 11 99 25 109 18 C113 15 115 19 111 21"/>
+      <circle fill="url(#goldGrad)" stroke="none" cx="60" cy="32" r="1.5"/>
+      <circle fill="url(#goldGrad)" stroke="none" cx="3" cy="18" r="1.4"/>
+      <circle fill="url(#goldGrad)" stroke="none" cx="117" cy="18" r="1.4"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ================= OPENING : tap to open (no text) ================= -->
+<div id="opening" aria-label="Tap to open invitation" role="button">
+  <div class="stage">
+    <img src="gate_closed.jpg" alt="">
+    <video id="gateVideo" src="gate_opening.mp4" playsinline webkit-playsinline preload="auto" poster="gate_closed.jpg"></video>
+    <div class="tap">Tap to Open</div>
+  </div>
+</div>
+
+<canvas id="fx"></canvas>
+
+<main id="main">
+
+  <!-- ================= 1. INVITATION CARD ================= -->
+  <section id="card" data-name="Invitation">
+    <div class="card-wrap" id="cardWrap">
+      <video class="card-bg" src="card_bg_flowers.mp4" autoplay muted loop playsinline webkit-playsinline preload="auto"></video>
+      <div class="card-tint"></div>
+      <img class="frame" src="invitation_frame.png" alt="Floral arch invitation">
+      <div class="card-text" id="cardText">
+        <div class="ganesh fx zoom" style="--d:200ms">ॐ</div>
+        <div class="shlok fx" style="--d:400ms">Vakratunda Mahakaya, Suryakoti Samaprabha</div>
+        <div class="small fx" style="--d:600ms">With the blessings of our families,<br>we joyfully invite you to celebrate<br>the wedding of</div>
+        <div class="name gold-text" data-split style="--d:900ms">Aarav</div>
+        <div class="parents fx" style="--d:1300ms">S/o Mr. Rajesh &amp; Mrs. Sunita Sharma</div>
+        <div class="fx zoom" style="--d:1500ms"><span class="amp">&amp;</span></div>
+        <div class="name gold-text" data-split style="--d:1700ms">Ananya</div>
+        <div class="parents fx" style="--d:2100ms">D/o Mr. Venkatesh &amp; Mrs. Lakshmi Iyer</div>
+        <a href="#save-date" class="btn btn-line btn-sm fx mag" style="--d:2400ms">Save the Date</a>
+      </div>
+      <i class="twinkle" style="left:20%;top:14%;animation-delay:.2s"></i>
+      <i class="twinkle" style="left:76%;top:20%;animation-delay:1.1s"></i>
+      <i class="twinkle" style="left:16%;top:62%;animation-delay:1.8s"></i>
+      <i class="twinkle" style="left:80%;top:70%;animation-delay:.7s"></i>
+      <i class="twinkle" style="left:50%;top:8%;animation-delay:2.2s"></i>
+    </div>
+  </section>
+
+  <!-- ================= 2. HEART SCRATCH DATE (scroll locked here) ================= -->
+  <section id="save-date" class="sage" data-name="Save the Date">
+    <div class="caps fx">Save the Date</div>
+    <h2 class="title gold-text" data-split style="--d:200ms">A Date with Forever</h2>
+    <svg class="orn" viewBox="0 0 220 24"><line x1="0" y1="12" x2="92" y2="12"/><line x1="128" y1="12" x2="220" y2="12"/><path d="M98 12 Q104 4 110 12 Q116 20 122 12"/><path class="gem" d="M110 4 L114 12 L110 20 L106 12 Z"/></svg>
+
+    <div class="heart-stage fx zoom" id="heartStage" style="--d:600ms">
+      <div class="heart-inner">
+        <div class="scratch-under">
+          <div class="day">SUNDAY</div>
+          <div class="rule"></div>
+          <div class="num">14</div>
+          <div class="month">February</div>
+          <div class="year">2027</div>
+        </div>
+        <canvas id="scratch"></canvas>
+        <div class="heart-sheen"></div>
+      </div>
+      <svg class="heart-line" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <path class="base" pathLength="300" d="M50,97 C50,97 3,66 3,33 C3,15 17,3 32,3 C41,3 47,8 50,15 C53,8 59,3 68,3 C83,3 97,15 97,33 C97,66 50,97 50,97 Z"/>
+        <path class="run" pathLength="300" d="M50,97 C50,97 3,66 3,33 C3,15 17,3 32,3 C41,3 47,8 50,15 C53,8 59,3 68,3 C83,3 97,15 97,33 C97,66 50,97 50,97 Z"/>
+      </svg>
+    </div>
+    <p class="lock-note fx" style="--d:900ms" id="lockNote"><i class="fi fi-rr-lock lk"></i><span id="lockText">Scratch the golden heart to unveil the date</span></p>
+    <div class="next-cue">THE CELEBRATIONS AWAIT<span><i class="fi fi-rr-angle-down"></i></span></div>
+  </section>
+
+  <!-- ================= 3. COUNTDOWN ================= -->
+  <section id="countdown" class="light gated" data-name="Countdown">
+    <div class="caps fx">Counting down to forever</div>
+    <h2 class="title gold-text" data-split style="--d:200ms">The Moments Remain</h2>
+    <div class="orbit fx zoom" style="--d:500ms">
+      <svg viewBox="0 0 230 230">
+        <circle class="dash2" cx="115" cy="115" r="112"/>
+        <circle class="dash" cx="115" cy="115" r="104"/>
+        <circle class="track" cx="115" cy="115" r="96"/>
+        <circle class="prog" id="secRing" cx="115" cy="115" r="96" stroke-dasharray="603.2" stroke-dashoffset="603.2"/>
+      </svg>
+      <span class="dot" id="secDot"></span>
+      <div class="core"><div class="mono">A &amp; A</div><div class="sub">14 · 02 · 2027</div></div>
+    </div>
+    <div class="odo fx" style="--d:800ms">
+      <div class="unit"><div class="digits" id="odoD"></div><small>Days</small></div>
+      <div class="unit"><div class="digits" id="odoH"></div><small>Hours</small></div>
+      <div class="unit"><div class="digits" id="odoM"></div><small>Mins</small></div>
+      <div class="unit"><div class="digits" id="odoS"></div><small>Secs</small></div>
+    </div>
+  </section>
+
+  <!-- ================= 4. ROYAL CELEBRATIONS (itinerary) ================= -->
+  <section id="celebrations" class="sage gated" data-name="Celebrations">
+    <div class="caps fx">Wedding Itinerary</div>
+    <h2 class="title gold-text" data-split style="--d:200ms">The Royal Celebrations</h2>
+    <div class="ring-stage fx zoom" id="ringStage" style="--d:500ms"><div class="ring" id="ring"></div></div>
+    <div class="ring-ctrl fx" style="--d:800ms">
+      <button class="arw" id="prevEv" aria-label="Previous"><i class="fi fi-rr-angle-left"></i></button>
+      <div class="chips" id="chips"></div>
+      <button class="arw" id="nextEv" aria-label="Next"><i class="fi fi-rr-angle-right"></i></button>
+    </div>
+    <p class="ring-hint fx" style="--d:1000ms"><b>Swipe</b> to explore &nbsp;·&nbsp; <b>Tap</b> a card to unveil</p>
+  </section>
+
+  <!-- ================= 5. VENUE & MAP ================= -->
+  <section id="venue" class="light gated" data-name="Venue">
+    <div class="caps fx">Where</div>
+    <h2 class="title gold-text" data-split style="--d:200ms">The Venue</h2>
+    <svg class="palace" viewBox="0 -6 200 90" aria-hidden="true">
+      <path d="M6 82 H194 M24 82 V46 H46 V82 M154 82 V46 H176 V82 M24 46 Q35 30 46 46 M154 46 Q165 30 176 46 M35 34 V26 M165 34 V26 M58 82 V44 H142 V82 M58 44 Q100 -6 142 44 M100 12 V0 M96 4 H104 M84 82 V62 Q100 48 116 62 V82 M66 82 V66 Q72 58 78 66 V82 M122 82 V66 Q128 58 134 66 V82 M10 82 V60 H20 V82 M180 82 V60 H190 V82 M58 52 H142"/>
+    </svg>
+    <div class="venue-card fx" style="--d:500ms">
+      <h3>The Leela Palace Udaipur</h3>
+      <address>Lake Pichola, Udaipur,<br>Rajasthan 313001, India</address>
+      <div class="map-panel">
+        <iframe class="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Venue map"
+          src="https://www.google.com/maps?q=The+Leela+Palace+Udaipur&output=embed"></iframe>
+      </div>
+      <a class="btn btn-gold mag" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=The+Leela+Palace+Udaipur"><i class="fi fi-rr-marker"></i> Get Directions</a>
+    </div>
+  </section>
+
+  <!-- ================= 7. THANK YOU + DAWAT NAAMA FOOTER ================= -->
+  <section id="thanks" class="sage gated" data-name="Thank You">
+    <div class="thanks-body" style="position:relative">
+      <svg class="big-heart fx zoom" id="bigHeart" viewBox="0 0 100 100" aria-label="Send love">
+        <path pathLength="320" d="M50,92 C50,92 6,64 6,33 C6,16 19,6 33,6 C42,6 47,11 50,18 C53,11 58,6 67,6 C81,6 94,16 94,33 C94,64 50,92 50,92 Z"/>
+      </svg>
+      <div class="tap-heart fx" style="--d:600ms">tap the heart to send your love</div>
+      <div class="caps fx" style="--d:300ms;margin-top:14px">With gratitude</div>
+      <h2 class="title gold-text" data-split style="--d:400ms">Thank You</h2>
+      <svg class="orn" viewBox="0 0 220 24"><line x1="0" y1="12" x2="92" y2="12"/><line x1="128" y1="12" x2="220" y2="12"/><path d="M98 12 Q104 4 110 12 Q116 20 122 12"/><path class="gem" d="M110 4 L114 12 L110 20 L106 12 Z"/></svg>
+      <p class="lead fx" style="--d:900ms">Thank you for being a part of our story.<br>Your love, blessings and presence will make<br>our special day truly complete.</p>
+      <div class="sign gold-text" data-split style="--d:1300ms">Aarav &amp; Ananya</div>
+      <div class="fam fx" style="--d:2000ms">THE SHARMA &amp; IYER FAMILIES</div>
+    </div>
+    <footer class="dn fx" style="--d:600ms">
+      <img src="dawat-naama-footer.png" alt="Dawat Naama - Where Every Invitation Becomes an Experience. +91 7823802744 | @dawatnaama.digital">
+    </footer>
+  </section>
+</main>
+
+<script>
+/* ---- inspect / copy deterrent ---- */
+(function(){
+  function no(e){e.preventDefault();e.stopPropagation();return false;}
+  document.addEventListener('contextmenu',no,true);
+  document.addEventListener('dragstart',no,true);
+  document.addEventListener('copy',no,true);
+  document.addEventListener('cut',no,true);
+  document.addEventListener('selectstart',function(e){if(!/input|textarea/i.test(e.target.tagName)) no(e);},true);
+  document.addEventListener('keydown',function(e){
+    var k=(e.key||'').toLowerCase(), c=e.ctrlKey||e.metaKey;
+    if(k==='f12'||e.keyCode===123) return no(e);
+    if(c&&(e.shiftKey||e.altKey)&&['i','j','c','k'].indexOf(k)>-1) return no(e);
+    if(c&&['u','s','p'].indexOf(k)>-1) return no(e);
+  },true);
+})();
+
+(function(){
+  var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var body=document.body, main=$('#main');
+
+  /* =========================================================
+     1. TEXT SPLITTING (letter-by-letter magic)
+  ========================================================= */
+  $$('[data-split]').forEach(function(el){
+    var txt=el.textContent.trim(), i=0; el.textContent='';
+    txt.split(' ').forEach(function(word,wi,arr){
+      var w=document.createElement('span'); w.className='w';
+      Array.from(word).forEach(function(c){var s=document.createElement('span');s.className='ch';s.textContent=c;s.style.setProperty('--i',i++);w.appendChild(s);});
+      el.appendChild(w); if(wi<arr.length-1) el.appendChild(document.createTextNode(' '));
+    });
+  });
+
+  /* royal gold frames on every section after hero */
+  var FRAME='<div class="rf" aria-hidden="true"><i class="e t"></i><i class="e b"></i><i class="e l"></i><i class="e r"></i>'+
+    ['tl','tr','bl','br'].map(function(k){return '<svg class="c '+k+'" viewBox="0 0 110 110"><use href="#rfCorner"/></svg>';}).join('')+
+    '<span class="crest top"><svg viewBox="0 0 120 34"><use href="#rfCrest"/></svg></span><span class="crest bot"><svg viewBox="0 0 120 34"><use href="#rfCrest"/></svg></span>'+
+    '<span class="side l"><i></i></span><span class="side r"><i></i></span>'+
+    '<i class="glint" style="left:8px;top:8px;animation-delay:.4s"></i><i class="glint" style="right:8px;bottom:8px;animation-delay:1.9s"></i></div>';
+  $$('section:not(#card)').forEach(function(sec){
+    var host=sec.id==='thanks'?$('.thanks-body',sec):sec;
+    if(sec.id==='thanks') host.style.position='relative';
+    host.insertAdjacentHTML('afterbegin',FRAME);
+  });
+
+  /* =========================================================
+     3. SECTION ACTIVATION + NAV DOTS
+  ========================================================= */
+  var sections=$$('section');
+  var activeIO=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add('active');
+        if(e.target.id==='countdown') tick(true);
+      }
+    });
+  },{threshold:.5});
+
+  /* =========================================================
+     4. FX CANVAS: gold dust, finger trail, bursts
+  ========================================================= */
+  var cv=$('#fx'), cx=cv.getContext('2d'), W=0,H=0,DPR=Math.min(window.devicePixelRatio||1,2), parts=[];
+  function resize(){W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0);}
+  resize(); addEventListener('resize',resize);
+  var GOLDS=['#fff3c8','#f3d48a','#e9c46a','#d4ae62','#ffffff'];
+  function add(p){if(parts.length<420) parts.push(p);}
+  function dust(){add({x:Math.random()*W,y:H+10,vx:(Math.random()-.5)*.2,vy:-(.15+Math.random()*.35),r:.6+Math.random()*1.6,life:0,max:600+Math.random()*500,c:GOLDS[(Math.random()*4)|0],tw:Math.random()*6,type:'dust'});}
+  for(var d0=0;d0<30;d0++){dust();parts[parts.length-1].y=Math.random()*H;}
+  function spark(x,y,n,spd,star){for(var i=0;i<n;i++){var a=Math.random()*Math.PI*2,s=(spd||1)*(.5+Math.random()*2.2);
+    add({x:x,y:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-(star?1:.3),r:star?1.5+Math.random()*2.5:.8+Math.random()*1.8,life:0,max:50+Math.random()*50,c:GOLDS[(Math.random()*5)|0],g:.04,type:star?'star':'spark',tw:0});}}
+  window.__burst=function(x,y,n){spark(x,y,n||60,2.2,true);};
+  function drawStar(x,y,r){cx.beginPath();cx.moveTo(x,y-r*2.6);cx.quadraticCurveTo(x,y,x+r*2.6,y);cx.quadraticCurveTo(x,y,x,y+r*2.6);cx.quadraticCurveTo(x,y,x-r*2.6,y);cx.quadraticCurveTo(x,y,x,y-r*2.6);cx.fill();}
+  var dustTimer=0;
+  (function loop(){
+    cx.clearRect(0,0,W,H);
+    if(++dustTimer%14===0) dust();
+    for(var i=parts.length-1;i>=0;i--){
+      var p=parts[i]; p.life++;
+      if(p.type==='dust'){p.x+=p.vx+Math.sin((p.life+p.tw*100)/60)*.15;p.y+=p.vy;}
+      else{p.vx*=.97;p.vy=p.vy*.97+p.g;p.x+=p.vx;p.y+=p.vy;}
+      var k=1-p.life/p.max; if(k<=0||p.y<-20){parts.splice(i,1);continue;}
+      var a=p.type==='dust'?Math.min(1,p.life/60)*k*(.45+.55*Math.abs(Math.sin(p.life/25+p.tw))):k;
+      cx.globalAlpha=a; cx.fillStyle=p.c;
+      if(p.type==='star'||(p.type==='dust'&&p.r>1.8)) drawStar(p.x,p.y,p.r*(p.type==='star'?k:1));
+      else{cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill();}
+    }
+    cx.globalAlpha=1; requestAnimationFrame(loop);
+  })();
+  var lastTrail=0;
+  addEventListener('pointermove',function(e){
+    if(!main.classList.contains('shown')) return;
+    var t=performance.now(); if(t-lastTrail<22) return; lastTrail=t;
+    spark(e.clientX,e.clientY,2,.6,Math.random()<.35);
+  },{passive:true});
+
+  /* petals */
+  function petals(n){for(var i=0;i<n;i++)(function(i){setTimeout(function(){var p=document.createElement('div');p.className='petal';p.style.left=Math.random()*100+'vw';p.style.setProperty('--x',(Math.random()*160-80)+'px');p.style.animationDuration=(4+Math.random()*4)+'s';p.style.transform='scale('+(.6+Math.random()*.8)+')';body.appendChild(p);setTimeout(function(){p.remove();},9000);},i*150);})(i);}
+
+  /* =========================================================
+     5. OPENING (tap -> gate video -> crossfade into card)
+  ========================================================= */
+  var opening=$('#opening'), stageEl=$('#opening .stage'), video=$('#gateVideo'), cardVideo=$('.card-bg'), opened=false, transitioned=false;
+  function setMask(v){opening.style.webkitMaskImage=v;opening.style.maskImage=v;}
+  function easeInOut(k){return k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;}
+  function finishOpening(){
+    if(transitioned) return; transitioned=true;
+    if(cardVideo){cardVideo.currentTime=0;cardVideo.play().catch(function(){});}
+    window.scrollTo(0,0); body.classList.remove('locked');
+    // hero starts deep inside the gate and travels forward as we pass through it
+    requestAnimationFrame(function(){ main.classList.add('shown'); });
+    sections.forEach(function(s){activeIO.observe(s);});
+    var t0=performance.now(), D=2600, maxR=Math.hypot(innerWidth,innerHeight)*.9;
+    (function step(t){
+      var k=Math.min(1,(t-t0)/D), e=easeInOut(k);
+      stageEl.style.transform='scale('+(1+e*1.6)+')';
+      var rx=Math.max(1,e*maxR), ry=rx*1.35;
+      setMask('radial-gradient('+rx+'px '+ry+'px at 50% 50%, transparent 0%, transparent 62%, #000 100%)');
+      opening.style.opacity=k<.65?1:Math.max(0,1-(k-.65)/.35);
+      if(k<1) requestAnimationFrame(step);
+      else{opening.classList.add('done');setMask('');try{video.pause();}catch(err){}}
+    })(t0);
+    setTimeout(function(){petals(26);spark(innerWidth/2,innerHeight*.45,70,2.4,true);},1500);
+  }
+  video.addEventListener('timeupdate',function(){if(video.duration&&video.currentTime>=video.duration-1.4) finishOpening();});
+  opening.addEventListener('click',function(){
+    if(opened) return; opened=true; opening.classList.add('playing');
+    try{if(window.DeviceOrientationEvent&&DeviceOrientationEvent.requestPermission) DeviceOrientationEvent.requestPermission().catch(function(){});}catch(e){}
+    video.muted=false; var p=video.play();
+    if(p&&p.catch) p.catch(function(){video.muted=true;video.play().catch(finishOpening);});
+  });
+  video.addEventListener('ended',finishOpening);
+  video.addEventListener('error',function(){if(opened) finishOpening();});
+
+  /* =========================================================
+     6. HERO PARALLAX TILT (finger / mouse / gyroscope)
+  ========================================================= */
+  var wrap=$('#cardWrap'), layers=[[$('.card-bg',wrap),-10],[$('.card-tint',wrap),-10],[$('.frame',wrap),4],[$('#cardText'),12]];
+  function tilt(x,y){layers.forEach(function(l){l[0].style.transform='translate('+(x*l[1])+'px,'+(y*l[1])+'px)';});}
+  $('#card').addEventListener('pointermove',function(e){var r=this.getBoundingClientRect();tilt((e.clientX-r.left)/r.width*2-1,(e.clientY-r.top)/r.height*2-1);});
+  $('#card').addEventListener('pointerleave',function(){tilt(0,0);});
+  addEventListener('deviceorientation',function(e){if(e.gamma==null)return;tilt(Math.max(-1,Math.min(1,e.gamma/25)),Math.max(-1,Math.min(1,(e.beta-45)/25)));});
+
+  /* magnetic buttons */
+  $$('.mag').forEach(function(b){
+    b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.25)+'px,'+((e.clientY-r.top-r.height/2)*.35)+'px)';});
+    b.addEventListener('pointerleave',function(){b.style.transform='';});
+  });
+
+  /* =========================================================
+     7. HEART SCRATCH CARD  — locks scroll until revealed
+  ========================================================= */
+  var sc=$('#scratch'), sx=sc.getContext('2d'), drawing=false, cleared=false, startOpaque=0, sw=0, sh=0, sdpr=1, lastPt=null;
+  function heartPath(c,w,h,inset){
+    var X=function(v){return inset+(w-2*inset)*v}, Y=function(v){return inset+(h-2*inset)*v};
+    c.beginPath(); c.moveTo(X(.5),Y(.97));
+    c.bezierCurveTo(X(.5),Y(.97),X(.03),Y(.66),X(.03),Y(.33));
+    c.bezierCurveTo(X(.03),Y(.15),X(.17),Y(.03),X(.32),Y(.03));
+    c.bezierCurveTo(X(.41),Y(.03),X(.47),Y(.08),X(.5),Y(.15));
+    c.bezierCurveTo(X(.53),Y(.08),X(.59),Y(.03),X(.68),Y(.03));
+    c.bezierCurveTo(X(.83),Y(.03),X(.97),Y(.15),X(.97),Y(.33));
+    c.bezierCurveTo(X(.97),Y(.66),X(.5),Y(.97),X(.5),Y(.97)); c.closePath();
+  }
+  function paintCover(){
+    if(!sc.offsetWidth) return;
+    sdpr=window.devicePixelRatio||1; sw=sc.offsetWidth; sh=sc.offsetHeight;
+    sc.width=sw*sdpr; sc.height=sh*sdpr; sx.setTransform(sdpr,0,0,sdpr,0,0);
+    sx.globalCompositeOperation='source-over';
+    var g=sx.createRadialGradient(sw*.35,sh*.28,8,sw/2,sh/2,sw*.75);
+    g.addColorStop(0,'#fff0c2');g.addColorStop(.35,'#e6c475');g.addColorStop(.7,'#c09346');g.addColorStop(1,'#8a6428');
+    heartPath(sx,sw,sh,0); sx.fillStyle=g; sx.fill();
+    sx.save(); heartPath(sx,sw,sh,0); sx.clip();
+    for(var i=0;i<900;i++){sx.fillStyle='rgba(255,255,255,'+(Math.random()*.4)+')';sx.fillRect(Math.random()*sw,Math.random()*sh,1.3,1.3);}
+    for(var j=0;j<14;j++){sx.strokeStyle='rgba(255,248,220,.12)';sx.lineWidth=1;sx.beginPath();sx.arc(sw/2,sh*.48,12+j*12,0,6.283);sx.stroke();}
+    sx.restore();
+    sx.strokeStyle='rgba(255,250,230,.75)';sx.lineWidth=1.4;heartPath(sx,sw,sh,16);sx.stroke();
+    sx.strokeStyle='rgba(255,250,230,.4)';sx.lineWidth=1;heartPath(sx,sw,sh,24);sx.stroke();
+    sx.fillStyle='rgba(90,40,10,.25)';sx.textAlign='center';sx.textBaseline='middle';
+    sx.font='46px "Great Vibes", cursive';sx.fillText('A & A',sw/2+1,sh*.42+1);
+    sx.fillStyle='rgba(255,252,240,.95)';sx.fillText('A & A',sw/2,sh*.42);
+    sx.font='600 10px Cinzel, serif';sx.fillStyle='rgba(255,252,240,.9)';
+    if('letterSpacing' in sx) sx.letterSpacing='4px';
+    sx.fillText('SCRATCH HERE',sw/2,sh*.6);
+    if('letterSpacing' in sx) sx.letterSpacing='0px';
+    startOpaque=countOpaque();
+    sx.globalCompositeOperation='destination-out'; sx.lineCap='round'; sx.lineJoin='round'; sx.lineWidth=46;
+  }
+  function countOpaque(){var d=sx.getImageData(0,0,sc.width,sc.height).data,n=0;for(var i=3;i<d.length;i+=48){if(d[i]>40)n++;}return n;}
+  function pt(e){var r=sc.getBoundingClientRect(),t=e.touches?e.touches[0]:e,kx=sw/r.width,ky=sh/r.height;return{x:(t.clientX-r.left)*kx,y:(t.clientY-r.top)*ky,cx:t.clientX,cy:t.clientY};}
+  function scratchMove(e){
+    if(!drawing||cleared) return; e.preventDefault();
+    var p=pt(e);
+    sx.beginPath(); if(lastPt){sx.moveTo(lastPt.x,lastPt.y);sx.lineTo(p.x,p.y);sx.stroke();}
+    sx.beginPath(); sx.arc(p.x,p.y,23,0,6.283); sx.fill(); lastPt=p;
+    spark(p.cx,p.cy,3,1.2,Math.random()<.5);
+    if(navigator.vibrate&&Math.random()<.08) navigator.vibrate(6);
+    check();
+  }
+  var ct; function check(){clearTimeout(ct);ct=setTimeout(function(){if(cleared||!startOpaque)return;if(countOpaque()/startOpaque<.42) unlock();},90);}
+  function unlock(){
+    cleared=true; sc.classList.add('cleared');
+    var hs=$('#heartStage'); hs.classList.add('won');
+    var r=hs.getBoundingClientRect(); spark(r.left+r.width/2,r.top+r.height/2,120,3,true);
+    petals(36);
+    var lk=$('#lockNote .lk');lk.classList.remove('fi-rr-lock');lk.classList.add('fi-rr-heart'); $('#lockText').textContent='We can\'t wait to celebrate with you!';
+    body.classList.add('unlocked');
+    setTimeout(function(){ $('#countdown').scrollIntoView({behavior:'smooth'}); },2600);
+  }
+  ['mousedown','touchstart'].forEach(function(ev){sc.addEventListener(ev,function(e){drawing=true;lastPt=null;scratchMove(e);},{passive:false});});
+  sc.addEventListener('touchmove',scratchMove,{passive:false});
+  addEventListener('mousemove',scratchMove,{passive:false});
+  ['mouseup','touchend','touchcancel'].forEach(function(ev){addEventListener(ev,function(){drawing=false;lastPt=null;});});
+  function initCover(){ (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(paintCover); }
+  addEventListener('load',initCover);
+  var coverIO=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!cleared&&!startOpaque) paintCover();});});
+  coverIO.observe(sc);
+
+  /* =========================================================
+     8. COUNTDOWN — odometer digits + orbit ring
+  ========================================================= */
+  var target=new Date('2027-02-14T19:00:00+05:30').getTime();
+  function setOdo(el,str){
+    while(el.children.length<str.length){var col=document.createElement('div');col.className='col';for(var i=0;i<10;i++){var s=document.createElement('span');s.textContent=i;col.appendChild(s);}el.insertBefore(col,el.firstChild);}
+    while(el.children.length>str.length) el.removeChild(el.firstChild);
+    Array.prototype.forEach.call(el.children,function(col,i){col.style.transform='translateY('+(-1.1*+str[i])+'em)';});
+  }
+  function pad(n){return (n<10?'0':'')+n;}
+  function tick(){
+    var diff=Math.max(0,target-Date.now()), s=Math.floor(diff/1000)%60;
+    setOdo($('#odoD'),String(Math.floor(diff/86400000)));
+    setOdo($('#odoH'),pad(Math.floor(diff/3600000)%24));
+    setOdo($('#odoM'),pad(Math.floor(diff/60000)%60));
+    setOdo($('#odoS'),pad(s));
+    var frac=(60-s)/60; $('#secRing').style.strokeDashoffset=603.2*(1-frac);
+    var a=frac*Math.PI*2-Math.PI/2, R=96/230*100;
+    $('#secDot').style.transform='translate('+(Math.cos(a)*R*2.3)+'px,'+(Math.sin(a)*R*2.3)+'px)';
+  }
+  tick(); setInterval(tick,1000);
+
+  /* =========================================================
+     9. ROYAL CELEBRATIONS — 3D draggable ring of flip cards
+  ========================================================= */
+  var EVENTS=[
+    {d:1,date:'Fri · 12 Feb',ico:'sun',nm:'Haldi',tm:'10:00 AM',pl:'Poolside Lawns, The Leela Palace',dc:'Shades of Yellow',sw:'#f2c94c'},
+    {d:1,date:'Fri · 12 Feb',ico:'utensils',nm:'Family Lunch',tm:'1:30 PM',pl:'The Dining Room',dc:'Smart Casual',sw:'#e8d9bf'},
+    {d:1,date:'Fri · 12 Feb',ico:'leaf',nm:'Mehendi',tm:'5:00 PM',pl:'Courtyard Gardens',dc:'Shades of Green',sw:'#6fa36a'},
+    {d:2,date:'Sat · 13 Feb',ico:'praying-hands',nm:'Ganesh Puja',tm:'11:00 AM',pl:'Temple Pavilion',dc:'Pastel Traditional',sw:'#f4c6c6'},
+    {d:2,date:'Sat · 13 Feb',ico:'music',nm:'Sangeet',tm:'7:30 PM',pl:'Durbar Hall, The Leela Palace',dc:'Indo-Western Glam',sw:'#8e5bd6'},
+    {d:3,date:'Sun · 14 Feb',ico:'horse-head',nm:'Baraat',tm:'5:30 PM',pl:'Palace Main Gate',dc:'Royal Ethnic',sw:'#d4553b'},
+    {d:3,date:'Sun · 14 Feb',ico:'flower',nm:'Varmala',tm:'6:30 PM',pl:'Lakeside Lawns',dc:'Traditional Indian',sw:'#c2185b'},
+    {d:3,date:'Sun · 14 Feb',ico:'flame',nm:'Pheras',tm:'7:00 PM',pl:'Lakeside Mandap',dc:'Traditional Indian',sw:'#b71c1c'},
+    {d:3,date:'Sun · 14 Feb',ico:'glass-cheers',nm:'Wedding Dinner',tm:'9:30 PM',pl:'Grand Terrace',dc:'Traditional Indian',sw:'#7a1630'},
+    {d:4,date:'Mon · 15 Feb',ico:'sparkles',nm:'Reception',tm:'8:00 PM',pl:'Grand Ballroom, The Leela Palace',dc:'Black Tie / Royal Indian',sw:'#1d1d2b'}
+  ];
+  var ring=$('#ring'), stage=$('#ringStage'), N=EVENTS.length, STEP=360/N, RAD=Math.round(77/Math.tan(Math.PI/N))+34, angle=0, cards=[];
+  EVENTS.forEach(function(ev,i){
+    var c=document.createElement('div'); c.className='ev-card'; c.dataset.i=i;
+    c.innerHTML='<div class="ev-inner"><div class="face front"><div class="ico"><i class="fi fi-rr-'+ev.ico+'"></i></div><div class="nm">'+ev.nm+'</div><div class="dy">DAY '+ev.d+' · '+ev.date.toUpperCase()+'</div><div class="tp">TAP TO UNVEIL</div></div>'+
+      '<div class="face back"><div class="tm"><i class="fi fi-rr-clock"></i>'+ev.tm+'</div><div class="nm2">'+ev.nm+'</div><div class="pl"><i class="fi fi-rr-marker"></i>'+ev.pl+'</div><div class="dc"><i class="fi fi-rr-shirt"></i>DRESS CODE</div><div class="sw"><i style="background:'+ev.sw+'"></i>'+ev.dc+'</div></div></div>';
+    ring.appendChild(c); cards.push(c);
+  });
+  var chipsEl=$('#chips');
+  [1,2,3,4].forEach(function(d){var b=document.createElement('button');b.className='chip';b.textContent='DAY '+d;b.dataset.d=d;
+    b.addEventListener('click',function(){var idx=EVENTS.findIndex(function(e){return e.d===d;});rotateTo(idx);userTouched();});chipsEl.appendChild(b);});
+  function norm(a){a=((a%360)+540)%360-180;return a;}
+  function frontIndex(){return ((Math.round(angle/STEP)%N)+N)%N;}
+  function render(){
+    ring.style.transform='translateZ('+(-RAD)+'px) rotateY('+(-angle)+'deg)';
+    var fi=frontIndex();
+    cards.forEach(function(c,i){
+      var rel=norm(i*STEP-angle), cos=Math.cos(rel*Math.PI/180);
+      c.style.transform='rotateY('+(i*STEP)+'deg) translateZ('+RAD+'px)';
+      c.style.setProperty('--o',Math.max(.05,Math.pow((cos+1)/2,1.6)).toFixed(3));
+      c.style.pointerEvents=Math.abs(rel)>80?'none':'auto';
+      c.classList.toggle('front-most',i===fi);
+      if(i!==fi&&c.classList.contains('flipped')) c.classList.remove('flipped');
+    });
+    $$('.chip',chipsEl).forEach(function(ch){ch.classList.toggle('on',+ch.dataset.d===EVENTS[fi].d);});
+  }
+  var anim=null;
+  function animateTo(target,dur){
+    cancelAnimationFrame(anim); var from=angle, t0=performance.now(); dur=dur||800;
+    (function step(t){var k=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-k,4); angle=from+(target-from)*e; render(); if(k<1) anim=requestAnimationFrame(step);})(t0);
+  }
+  function rotateTo(i){var cur=frontIndex(), delta=norm((i-cur)*STEP); animateTo(Math.round(angle/STEP)*STEP+delta,900);}
+  var drag=null, lastTouch=0;
+  function userTouched(){lastTouch=Date.now();}
+  stage.addEventListener('pointerdown',function(e){
+    cancelAnimationFrame(anim); userTouched();
+    drag={x:e.clientX,y:e.clientY,a:angle,lx:e.clientX,lt:performance.now(),v:0,moved:false,card:e.target.closest('.ev-card')};
+  });
+  addEventListener('pointermove',function(e){
+    if(!drag) return; var dx=e.clientX-drag.x;
+    if(Math.abs(dx)>6) drag.moved=true;
+    if(!drag.moved) return;
+    var now=performance.now(); drag.v=(e.clientX-drag.lx)/Math.max(1,now-drag.lt); drag.lx=e.clientX; drag.lt=now;
+    angle=drag.a-dx*.32; render();
+  });
+  addEventListener('pointerup',function(){
+    if(!drag) return; var d=drag; drag=null; userTouched();
+    if(!d.moved){
+      if(d.card){var i=+d.card.dataset.i;
+        if(i===frontIndex()){d.card.classList.toggle('flipped');var r=d.card.getBoundingClientRect();spark(r.left+r.width/2,r.top+r.height/2,30,1.6,true);}
+        else rotateTo(i);}
+      return;
+    }
+    var target=angle-d.v*260; animateTo(Math.round(target/STEP)*STEP,900);
+  });
+  addEventListener('pointercancel',function(){if(drag){drag=null;animateTo(Math.round(angle/STEP)*STEP);}});
+  $('#prevEv').addEventListener('click',function(){userTouched();animateTo(Math.round(angle/STEP)*STEP-STEP,800);});
+  $('#nextEv').addEventListener('click',function(){userTouched();animateTo(Math.round(angle/STEP)*STEP+STEP,800);});
+  render();
+  setInterval(function(){
+    var sec=$('#celebrations'), r=sec.getBoundingClientRect();
+    var visible=r.top<innerHeight*.5&&r.bottom>innerHeight*.5;
+    if(visible&&!drag&&Date.now()-lastTouch>5000&&!$('.ev-card.flipped')) animateTo(Math.round(angle/STEP)*STEP+STEP,1200);
+  },3800);
+
+  /* =========================================================
+     12. THANK YOU — tap heart to release floating hearts
+  ========================================================= */
+  $('#bigHeart').addEventListener('click',function(){
+    var r=this.getBoundingClientRect(), x=r.left+r.width/2, y=r.top+r.height/2;
+    spark(x,y,50,2,true);
+    for(var i=0;i<14;i++)(function(i){setTimeout(function(){
+      var h=document.createElement('span');h.className='float-heart fi fi-rr-heart';
+      h.style.left=(x-10)+'px';h.style.top=(y-10)+'px';h.style.setProperty('--x',(Math.random()*200-100)+'px');h.style.setProperty('--r',(Math.random()*90-45)+'deg');
+      h.style.color=['#e9c46a','#f7e1d7','#ffffff','#c9a24f'][i%4];
+      body.appendChild(h);setTimeout(function(){h.remove();},2700);
+    },i*70);})(i);
+  });
+})();
+</script>
+</body>
+</html>
